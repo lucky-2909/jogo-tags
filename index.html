@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação: HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Quem sou eu? 🤔</h1>
+        <p>Adivinhe as 25 tags HTML e as 25 propriedades CSS mais fáceis!</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="setMode('html')">Modo HTML</button>
+        <button class="tab-btn" onclick="setMode('css')">Modo CSS</button>
+    </div>
+
+    <main class="game-container">
+        <div class="score-board">
+            <span>Acertos: <strong id="score">0</strong></span>
+        </div>
+
+        <div class="card card-game">
+            <div class="card-header">
+                <span class="badge" id="hint-type">Dica</span>
+            </div>
+            <p id="hint-desc">Carregando dica...</p>
+            <div class="example" id="hint-ex">Carregando exemplo...</div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-guess" placeholder="Digite sua resposta aqui..." autocomplete="off">
+            <button class="action-btn" onclick="checkAnswer()">Enviar</button>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+
+        <button id="next-btn" class="action-btn next-btn hide" onclick="nextQuestion()">Próxima</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
